@@ -1,5 +1,44 @@
 # BacklinkGenie MCP server
 
+[![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.backlinkgenie%2Fbacklinkgenie-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=com.backlinkgenie/backlinkgenie)
+[![Glama](https://img.shields.io/badge/Glama-connector-purple)](https://glama.ai/mcp/connectors/com.backlinkgenie/backlinkgenie)
+[![Transport](https://img.shields.io/badge/transport-streamable_HTTP-green)](https://app.backlinkgenie.com/mcp)
+[![Auth](https://img.shields.io/badge/auth-OAuth_2.1_%7C_API_key-orange)](#authentication)
+[![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+
+[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=backlinkgenie&config=eyJ1cmwiOiJodHRwczovL2FwcC5iYWNrbGlua2dlbmllLmNvbS9tY3AifQ==)
+
+## Quick install
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http backlinkgenie https://app.backlinkgenie.com/mcp
+```
+
+**Cursor** (`~/.cursor/mcp.json`), or use the button above
+
+```json
+{ "mcpServers": { "backlinkgenie": { "url": "https://app.backlinkgenie.com/mcp" } } }
+```
+
+**Claude Desktop**: Settings → Connectors → Add custom connector → `https://app.backlinkgenie.com/mcp`. Or in `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "backlinkgenie": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://app.backlinkgenie.com/mcp"]
+    }
+  }
+}
+```
+
+Each of these opens a BacklinkGenie sign-in window the first time. To use an API key instead, see [Setup](#setup).
+
+## About
+
 Remote [Model Context Protocol](https://modelcontextprotocol.io) server for [BacklinkGenie](https://backlinkgenie.com), a link-building outreach agent. It finds posts in your niche where your product belongs, drafts pitches to the editors, and tracks the links you win. The MCP server lets Claude, ChatGPT, Cursor, Claude Code, Codex, Gemini CLI, Windsurf, n8n or any other MCP client work that queue: review and approve pitches, read and answer editor replies, import posts you want to be in, and check which links are live.
 
 This repository holds the public docs and the registry manifest. The server itself is hosted; there is nothing to install or run locally.
