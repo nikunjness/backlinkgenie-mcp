@@ -54,11 +54,11 @@ Two ways to connect:
 - **Sign-in (OAuth 2.1).** Claude and ChatGPT connectors only need the URL. They open a BacklinkGenie sign-in window and you approve access. The server publishes its metadata at `https://app.backlinkgenie.com/.well-known/oauth-protected-resource` (authorization code + PKCE, dynamic client registration).
 - **API key.** Clients that don't do sign-in send a key as a Bearer token: `Authorization: Bearer bg_live_...`. Create keys in BacklinkGenie under **Settings → MCP**. Keys start with `bg_live_`, are shown once, are per person, and can be revoked.
 
-MCP access is included on the Growth and Agency plans.
+MCP access is included on every paid plan (Starter, Growth and Agency). Without a paid plan, `start_free_report` still works.
 
 ## Tools
 
-22 tools. Read-only tools are safe to run any time. Tools marked "changes things" send, approve, edit or create something, and the server tells the assistant to confirm with you first.
+22 tools. Read-only tools are safe to run any time. Tools marked "changes things" send, approve, edit or create something, and they're annotated as destructive or open-world, so assistants such as Claude and ChatGPT confirm with you before calling them.
 
 | Tool | What it does | Type |
 |---|---|---|
@@ -75,12 +75,12 @@ MCP access is included on the Growth and Agency plans.
 | `import_posts` | Gives the agent specific post URLs to pitch. It qualifies them, finds the contact and drafts. | Changes things |
 | `list_drafts` | Pitches waiting for your approval, with the post, contact and why it fits. | Read only |
 | `edit_draft` | Changes a pitch's subject or body. Edits go through the quality check before they're saved. | Changes things |
-| `approve_draft` | Queues one pitch for sending. Your assistant is told to ask you first. | Changes things |
+| `approve_draft` | Queues one pitch for sending from your site's mailbox. Sends a real email. | Changes things |
 | `discard_draft` | Throws a pitch away and skips that site. | Changes things |
 | `list_replies` | Conversations where an editor answered, filterable by hot, warm, paid offer, neutral, cold or closed. | Read only |
 | `get_conversation` | The full thread for one conversation. | Read only |
 | `generate_reply` | Drafts your next reply: the exact page, the anchor text and a sentence the editor can paste. Doesn't send. | Read only |
-| `send_reply` | Sends a reply you've confirmed. Passes the same quality check as the dashboard. | Changes things |
+| `send_reply` | Sends a reply you've confirmed. Goes reply-all to the people the editor looped in; pass `cc` to copy only some of them (new people can't be added). Passes the same quality check as the dashboard. | Changes things |
 | `mark_link_won` | Records a link an editor added, so it's monitored from then on. | Changes things |
 | `list_links` | Links you've won and whether each one is still live and followed. | Read only |
 | `check_link` | Re-checks a won link now: live, removed or nofollow. | Read only |
@@ -227,7 +227,7 @@ More at https://backlinkgenie.com/ai-agents/.
 
 ## Pricing
 
-Start with a free prospect report: the posts in your niche worth a link. Paid plans start at $99/month (Starter). MCP access is on Growth ($249/month) and Agency ($499/month). See https://backlinkgenie.com/pricing/.
+Start with a free prospect report: the posts in your niche worth a link. Paid plans start at $99/month (Starter). MCP access is on every paid plan, including Starter; Growth is $249/month and Agency $499/month. See https://backlinkgenie.com/pricing/.
 
 ## Links
 
