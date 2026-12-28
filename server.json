@@ -2,9 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.backlinkgenie/backlinkgenie",
   "title": "BacklinkGenie",
-  "description": "Link-building outreach agent: find posts where you fit, approve pitches, read replies, track links.",
-  "version": "1.0.0",
+  "description": "Link building agent: finds posts where you belong, writes and sends pitches, tracks won links.",
+  "version": "1.3.0",
   "websiteUrl": "https://backlinkgenie.com/mcp/",
+  "repository": {
+    "url": "https://github.com/nikunjness/backlinkgenie-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
